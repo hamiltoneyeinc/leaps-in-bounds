@@ -1,0 +1,23 @@
+constant: ramsey-5-14
+bound: lower
+value: 277
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.RamseyCopyLifts46
+  theorem: LeapsInBounds.Proofs.RamseyCopyLifts46.ramsey_5_14_lower_277
+submitted_by:
+  github: hamiltoneyeinc
+  name: Christopher Hamilton
+date: 2026-12-23
+notes: >-
+  Pure-kernel Lean 4 proof of R(5, 14) >= 277 (+10 over the previous bound 267 of
+  Kuznetsov 2016), using zero sorry and standard Lean axioms only. Constructed by
+  applying a zero-deletion ordered six-copy lift (6 * 46 = 276 vertices, 13,284 red
+  edges) to an ordered-pentagon-free relabeling of the 46-vertex (3, 11)-graph
+  credited to G. Exoo (2013). Triangle-freeness, alpha < 11 (3,385-node branch and
+  clique-cover proof tree), and ordered-pentagon avoidance of the 46-vertex base
+  graph are all verified directly inside the Lean 4 kernel, and the general six-copy
+  lift theorem deduces K_5-freeness and alpha < 14 for the 276-vertex lifted graph.
+  Published in Christopher Hamilton, Formal Ramsey Theory Across Three Families
+  (2026), DOI 10.5281/zenodo.25574630,
+  https://github.com/hamiltoneyeinc/formal-ramsey-three-families-2026

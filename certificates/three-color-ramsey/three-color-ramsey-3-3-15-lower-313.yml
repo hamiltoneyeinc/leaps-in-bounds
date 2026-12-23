@@ -1,0 +1,22 @@
+constant: three-color-ramsey-3-3-15
+bound: lower
+value: 313
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.RamseyCopyLifts52
+  theorem: LeapsInBounds.Proofs.RamseyCopyLifts52.three_color_3_3_15_lower_313
+submitted_by:
+  github: hamiltoneyeinc
+  name: Christopher Hamilton
+date: 2026-12-23
+notes: >-
+  First pure-kernel Lean 4 proof of R(3, 3, 15) >= 313 on leaps-in-bounds, matching
+  C. J. Beisel's 2026 offline-verified ramseygraphs.org coloring 3-3-15-312-1 (313)
+  and improving by +44 over the DS1 literature bound 269 (Exoo-Tatarevic 2015), using
+  zero sorry and standard Lean axioms only. Constructed by applying a zero-deletion
+  six-copy 3-color lift (6 * 52 = 312 vertices) to a 52-vertex (3, 12)-graph verified
+  triangle-free with alpha < 12 inside the Lean 4 kernel. Prior art credit: C. J.
+  Beisel (2026) established R(3, 3, 15) >= 313 on ramseygraphs.org (3-3-15-312-1).
+  Formalized in Christopher Hamilton, Formal Ramsey Theory Across Three Families
+  (2026), DOI 10.5281/zenodo.25574630,
+  https://github.com/hamiltoneyeinc/formal-ramsey-three-families-2026

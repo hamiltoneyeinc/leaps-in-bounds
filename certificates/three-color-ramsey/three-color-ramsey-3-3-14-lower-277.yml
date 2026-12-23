@@ -1,0 +1,21 @@
+constant: three-color-ramsey-3-3-14
+bound: lower
+value: 277
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.RamseyCopyLifts46
+  theorem: LeapsInBounds.Proofs.RamseyCopyLifts46.three_color_3_3_14_lower_277
+submitted_by:
+  github: hamiltoneyeinc
+  name: Christopher Hamilton
+date: 2026-12-23
+notes: >-
+  Pure-kernel Lean 4 proof of R(3, 3, 14) >= 277 (+6 over C. J. Beisel's 2026
+  ramseygraphs.org coloring 3-3-14-270-1 giving 271, and +35 over Exoo-Tatarevic
+  2015 giving 242), using zero sorry and standard Lean axioms only. Constructed by
+  applying a zero-deletion six-copy 3-color lift (6 * 46 = 276 vertices; 5,292 edges
+  in color 0 and 7,992 edges in color 1) to the 46-vertex (3, 11)-graph credited to
+  G. Exoo (2013), whose triangle-freeness and alpha < 11 are verified directly in the
+  Lean 4 kernel. Published in Christopher Hamilton, Formal Ramsey Theory Across Three
+  Families (2026), DOI 10.5281/zenodo.25574630,
+  https://github.com/hamiltoneyeinc/formal-ramsey-three-families-2026
