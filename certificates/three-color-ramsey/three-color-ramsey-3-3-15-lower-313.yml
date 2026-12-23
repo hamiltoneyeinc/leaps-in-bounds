@@ -10,13 +10,13 @@ submitted_by:
   name: Christopher Hamilton
 date: 2026-12-23
 notes: >-
-  First pure-kernel Lean 4 proof of R(3, 3, 15) >= 313 on leaps-in-bounds, matching
-  C. J. Beisel's 2026 offline-verified ramseygraphs.org coloring 3-3-15-312-1 (313)
-  and improving by +44 over the DS1 literature bound 269 (Exoo-Tatarevic 2015), using
-  zero sorry and standard Lean axioms only. Constructed by applying a zero-deletion
-  six-copy 3-color lift (6 * 52 = 312 vertices) to a 52-vertex (3, 12)-graph verified
-  triangle-free with alpha < 12 inside the Lean 4 kernel. Prior art credit: C. J.
-  Beisel (2026) established R(3, 3, 15) >= 313 on ramseygraphs.org (3-3-15-312-1).
-  Formalized in Christopher Hamilton, Formal Ramsey Theory Across Three Families
-  (2026), DOI 10.5281/zenodo.25574630,
+  Pure-kernel Lean 4 formal proof of R(3, 3, 15) >= 313 (raising the leaps-in-bounds
+  checked lower bound above Exoo-Tatarevic 2015 giving 269; zero sorry, standard Lean
+  axioms only). Formalizes C. J. Beisel's six-copy multicolor theorem (November 29,
+  2026, Theorem 1, Table 1, and Corollary 3, and ramseygraphs.org coloring
+  3-3-15-312-1) applied to a 52-vertex (3, 12)-graph (6 * 52 = 312 vertices) verified
+  triangle-free with alpha < 12 inside the Lean 4 kernel. Presented as a formal Lean 4
+  verification of Beisel's known result rather than a new numerical record. Formalized
+  in Christopher Hamilton, Formal Ramsey Theory Across Three Families (v1.1.0, 2026),
+  Concept DOI 10.5281/zenodo.25574629,
   https://github.com/hamiltoneyeinc/formal-ramsey-three-families-2026

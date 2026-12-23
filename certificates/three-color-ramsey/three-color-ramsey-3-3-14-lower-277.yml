@@ -10,12 +10,14 @@ submitted_by:
   name: Christopher Hamilton
 date: 2026-12-23
 notes: >-
-  Pure-kernel Lean 4 proof of R(3, 3, 14) >= 277 (+6 over C. J. Beisel's 2026
-  ramseygraphs.org coloring 3-3-14-270-1 giving 271, and +35 over Exoo-Tatarevic
-  2015 giving 242), using zero sorry and standard Lean axioms only. Constructed by
-  applying a zero-deletion six-copy 3-color lift (6 * 46 = 276 vertices; 5,292 edges
-  in color 0 and 7,992 edges in color 1) to the 46-vertex (3, 11)-graph credited to
-  G. Exoo (2013), whose triangle-freeness and alpha < 11 are verified directly in the
-  Lean 4 kernel. Published in Christopher Hamilton, Formal Ramsey Theory Across Three
-  Families (2026), DOI 10.5281/zenodo.25574630,
+  Pure-kernel Lean 4 formal proof of R(3, 3, 14) >= 277 (raising the leaps-in-bounds
+  checked lower bound above Exoo-Tatarevic 2015 giving 242; zero sorry, standard Lean
+  axioms only). Formalizes C. J. Beisel's six-copy multicolor theorem (November 29,
+  2026, Theorem 1, Table 1, and Corollary 3, which already established R(3, 3, 14)
+  >= 6 * 46 + 1 = 277 from G. Exoo's R(3, 11) >= 47 while checking a 270-vertex
+  coloring explicitly) applied to Exoo's 46-vertex (3, 11)-graph (6 * 46 = 276
+  vertices). Presented strictly as a formal Lean 4 verification of Beisel's known
+  result rather than a new numerical record. Formalized in Christopher Hamilton,
+  Formal Ramsey Theory Across Three Families (v1.1.0, 2026), Concept DOI
+  10.5281/zenodo.25574629,
   https://github.com/hamiltoneyeinc/formal-ramsey-three-families-2026

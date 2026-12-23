@@ -10,15 +10,16 @@ submitted_by:
   name: Christopher Hamilton
 date: 2026-12-23
 notes: >-
-  Pure-kernel Lean 4 proof of R(5, 15) >= 313 (+26 over the leaps-in-bounds baseline
-  287 of Liu 2026, and +12 over W. Mitchell's Dec 23 2026 ramseygraphs.org submission
-  5-15-300-1 giving 301), using zero sorry and standard Lean axioms only. Constructed
-  by applying a zero-deletion ordered six-copy lift (6 * 52 = 312 vertices, 16,854
-  red edges) to an ordered-pentagon-free relabeling of a 52-vertex (3, 12)-graph
-  (base graph from ramseygraphs.org). Triangle-freeness, alpha < 12 (compact branch
-  and clique-cover proof tree), and ordered-pentagon avoidance of the 52-vertex base
-  graph are verified directly inside the Lean 4 kernel, and the general six-copy lift
-  theorem deduces K_5-freeness and alpha < 15 for the 312-vertex lifted graph.
-  Published in Christopher Hamilton, Formal Ramsey Theory Across Three Families
-  (2026), DOI 10.5281/zenodo.25574630,
+  Pure-kernel Lean 4 formal proof of R(5, 15) >= 313 (raising the leaps-in-bounds
+  checked lower bound from 287 of Liu 2026; zero sorry, standard Lean axioms only).
+  Formalizes jamesal1's ordered six-label lift (ramsey_records v1.1.0,
+  proofs/ORDERED.md, December 23, 2026) applied to an ordered-pentagon-free
+  relabeling of the 52-vertex (3, 12)-graph 3-12-52-2 from ramseygraphs.org
+  (6 * 52 = 312 vertices, 16,854 red edges). Prior art credit: jamesal1 (v1.1.0)
+  introduced the ordered six-label lift; W. Mitchell uploaded an unchecked (n > 200)
+  312-vertex witness (5-15-312-1) on ramseygraphs.org on December 23, 2026 (14:38
+  UTC) using the same lift and base. Presented as a formal Lean 4 proof of a
+  contemporaneous bound rather than a new numerical record. Published in Christopher
+  Hamilton, Formal Ramsey Theory Across Three Families (v1.1.0, 2026), Concept DOI
+  10.5281/zenodo.25574629,
   https://github.com/hamiltoneyeinc/formal-ramsey-three-families-2026

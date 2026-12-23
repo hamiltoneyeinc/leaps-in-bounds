@@ -13,15 +13,20 @@ import Mathlib.Algebra.BigOperators.Fin
 /-!
 # Six-copy Ramsey lower-bound framework and independence-certificate verifier
 
-Pure-kernel Lean 4 framework for zero-deletion six-copy Ramsey lifts
-(`R(5, k + 3) >= 6n + 1` for ordered-pentagon-free `(3, k)`-graphs and
-`R(3, s, m + 3) >= 6n + 1` for `(s, m)`-graphs with `m >= 4`), together with
-a compact branch-and-clique-cover independence verifier (`IndepCert`) and
-adapters to `LeapsInBounds.Ramsey.LowerBound` and
+Pure-kernel Lean 4 formalization of:
+- C. J. Beisel's six-copy multicolor Ramsey lift (November 29, 2026, Theorem 1,
+  t = 6: `R(3, s, m + 3) >= 6n + 1` for `(s, m)`-graphs with `m >= 4`), and
+- `jamesal1`'s ordered six-label Ramsey lift (`ramsey_records` v1.1.0,
+  `proofs/ORDERED.md`, December 23, 2026: `R(5, k + 3) >= 6n + 1` for
+  ordered-pentagon-free `(3, k)`-graphs),
+
+together with a compact branch-and-clique-cover independence verifier (`IndepCert`)
+and adapters to `LeapsInBounds.Ramsey.LowerBound` and
 `LeapsInBounds.ThreeColorRamsey.LowerBound`.
 
-Reference: Christopher Hamilton, *Formal Ramsey Theory Across Three Families*,
-DOI 10.5281/zenodo.25574630 (2026).
+Reference: Christopher Hamilton, *Formal Ramsey Theory Across Three Families* (v1.1.0),
+Concept DOI 10.5281/zenodo.25574629,
+https://github.com/hamiltoneyeinc/formal-ramsey-three-families-2026 (2026).
 -/
 
 namespace LeapsInBounds.Proofs.RamseyCopyLiftsBase
